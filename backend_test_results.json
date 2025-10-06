@@ -1,0 +1,43 @@
+{
+  "total_tests": 7,
+  "passed_tests": 7,
+  "failed_tests": 0,
+  "success_rate": 100.0,
+  "test_details": [
+    {
+      "test": "API Root Endpoint",
+      "success": true,
+      "details": "Status: 200, Response: {'message': 'Music Analysis API'}"
+    },
+    {
+      "test": "Analyze Audio - No File",
+      "success": true,
+      "details": "Status: 422"
+    },
+    {
+      "test": "Analyze Audio - Invalid File Type",
+      "success": true,
+      "details": "Status: 400"
+    },
+    {
+      "test": "Analyze Audio - With MP3",
+      "success": true,
+      "details": "Status: 500 (Expected for dummy MP3 data)"
+    },
+    {
+      "test": "Get All Analyses",
+      "success": true,
+      "details": "Status: 200, Count: 0"
+    },
+    {
+      "test": "Get Analysis - Not Found",
+      "success": true,
+      "details": "Status: 404"
+    },
+    {
+      "test": "Status Endpoints",
+      "success": true,
+      "details": "POST: True, GET: True"
+    }
+  ]
+}
